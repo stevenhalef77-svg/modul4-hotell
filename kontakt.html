@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakta oss - Hotell Steven</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <a class="knapp" href="index.html">Välkommen</a>
+        <a class="knapp" href="kontakt.html">Kontakt</a>
+    </nav>
+
+    <main>
+        <h1>Skicka förfrågan eller kontakta oss</h1>
+        <p>Ni kan kontakta oss på tel: 080908789 eller skicka din fråga via formuläret nedan.</p>
+        <h2>Skicka din förfrågan via kontaktformuläret nedan:</h2>
+
+        <form class="contact-form">
+            <fieldset>
+                <legend>Namn</legend>
+                <label for="first-name">Förnamn *</label>
+                <input id="first-name" name="Förnamn" type="text" autocomplete="given-name" required>
+
+                <label for="last-name">Efternamn *</label>
+                <input id="last-name" name="Efternamn" type="text" autocomplete="family-name" required>
+            </fieldset>
+
+            <label for="phone">Telefon</label>
+            <input id="phone" name="Telefon" type="tel" autocomplete="tel">
+
+            <label for="email">E-post *</label>
+            <input id="email" name="E-post" type="email" autocomplete="email" required>
+
+            <label for="message">Meddelande *</label>
+            <textarea id="message" name="Meddelande" rows="6" required></textarea>
+
+            <button type="button">Skicka förfrågan</button>
+        </form>
+    </main>
+
+    <footer>
+        <div class="footer-columns">
+            <section>
+                <h2>Öppettider receptionen</h2>
+                <p>Måndag-söndag: 8-20</p>
+            </section>
+            <section>
+                <h3>Hitta till oss</h3>
+                <p>hejvägen 2b</p>
+                <p>892 32 Stockholm</p>
+            </section>
+            <section>
+                <h4>Kontakta oss</h4>
+                <p>Tel: 080908789</p>
+                <p>E-post: Hejhej@gmail.se</p>
+            </section>
+        </div>
+        <p class="copyright">&copy; StevenHalef</p>
+    </footer>
+</body>
+</html>
